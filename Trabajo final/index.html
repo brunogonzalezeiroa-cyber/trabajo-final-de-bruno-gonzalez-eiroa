@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mates Chamame</title>
+  <link rel="stylesheet" href="./misEstilos.css">
+</head>
+<body>
+  <!-- Header sticky -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#inicio" class="brand">
+        <img src="./recursos/logo mate.webp" alt="Logo" class="logo">
+        <strong>Marca Genérica</strong>
+      </a>
+      <nav>
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#caracteristicas">Características</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#galeria">Productos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1) HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-row">
+        <div class="hero-text">
+          <h1>Los mejores mates de la ciudad</h1>
+          <p>somos un emprendimiento con los mejores mates y de distintos tipos para ofrecerle lo mejor a nuestros clientes</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contacto">Comprar</a>
+            <a class="btn btn-ghost" href="#caracteristicas">Ver más</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="./recursos/mates.jpg" alt="distintos matesque vendemos">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) FEATURES -->
+    <section id="caracteristicas" class="features">
+      <div class="container">
+        <header class="section-head">
+          <h2>Características de nuestros mates</h2>
+      
+        </header>
+        <div class="feature-grid">
+          <article class="feature card">
+            <div class="icon">Numero 1</div>
+            <h3>Artesanales</h3>
+            <p>Los mates que vendemos son hechos de manera artesanal.</p>
+          </article>
+          <article class="feature card">
+            <div class="icon">Numero 2</div>
+            <h3>Variedad</h3>
+            <p>Tenemos una gran variedad de prouctos para el gusto de los clientes</p>
+          </article>
+          <article class="feature card">
+            <div class="icon">Numero 3</div>
+            <h3>Envio</h3>
+            <p>Hacemos entregas a todo el pais, sin importar donde estes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) ABOUT -->
+    <section id="nosotros" class="about">
+      <div class="container about-row">
+        <div class="about-img">
+          <img src="./recursos/Sobre nosotros.jpg" alt="Foto de producto">
+        </div>
+        <div class="about-text">
+          <h2>Sobre nosotros</h2>
+          <p>Somos un mini emprendimiento que le encanta tomar mate y crea los mejores mates artesanales para sus clientes.</p>
+          <p>Tenemos de distintos diseños y tamaños para qe encuentres el que mas te guste.</p>
+          <a class="btn btn-primary" href="#contacto">Contactanos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) GALERÍA / CARDS -->
+    <section id="galeria" class="gallery">
+      <div class="container">
+        <header class="section-head center">
+          <h2>Productos</h2>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <img src="./recursos/mate-imperial-algarrobo-1.webp" alt="Producto 1">
+            <div class="card-body">
+              <h3>Mate imperial de algarrobo</h3>
+              <p>Pack de Mate con bombilla y una llerva a eleccion</p>
+              <p ><strong>40000$</strong></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="./recursos/mate personalizado.png" alt="Procucto 2">
+            <div class="card-body">
+              <h3>Mate de cuero personalizado</h3>
+              <p> Mate personalizado a eleccion del cliente con bombilla </p>
+              <p><strong>45000$</strong></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="./recursos/mate torpedo.jpg" alt="Producto 3">
+            <div class="card-body">
+              <h3>Mate torpedo</h3>
+              <p>Mate torpedo hecho de calabaza y cincelado</p>
+              <p><strong>35000$</strong></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5) CONTACTO (maquetado simple) -->
+    <section id="contacto" class="contact">
+      <div class="container">
+        <header class="section-head">
+          <h2>Contacto</h2>
+          <p>contactenos para hacerle llegar el pedido</p>
+        </header>
+        <div class="contact-row">
+          <form class="card form" action="#" method="post">
+            <input type="text" name="nombre" placeholder="Tu nombre">
+            <input type="email" name="email" placeholder="Tu email">
+            <textarea name="mensaje" rows="6" placeholder="Tu mensaje"></textarea>
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+          <aside class="card info">
+            <h3>Datos </h3>
+            <p>Calle Falsa 123, CABA<br>+54 11 5555‑5555<br>hola@ejemplo.com</p>
+            <div class="fake-map">
+              <img src="./recursos/mapa.jpg" alt="ubicacion">
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <small>© 2025 Mate Chamame.</small>
+      <div class="foot-links">
+        <a href="#">Términos</a>
+        <span>•</span>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
